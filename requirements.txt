@@ -1,0 +1,27 @@
+# Core LLM + RAG framework
+langchain>=0.2.15
+langchain-community>=0.2.10
+langchain-openai>=0.1.10
+
+# Vector database
+chromadb>=0.5.5
+
+# PDF document parsing
+pypdf>=4.2.0
+
+# OpenAI SDK
+openai>=1.40.0
+
+# Tokenization and embedding utilities
+tiktoken>=0.7.0
+
+# General-purpose dependencies
+numpy>=1.26.0
+pandas>=2.2.0
+
+# Optional visualization & debugging
+matplotlib>=3.9.0
+rich>=13.7.0
+
+# Environment variable management (optional)
+python-dotenv>=1.0.1
